@@ -1,0 +1,17 @@
+# Jangan ikutkan file lokal, VCS, atau arsip besar ke image Docker Railway
+.git
+.gitignore
+.gitattributes
+config/env.php
+assets/uploads/products/*
+assets/uploads/umkm/*
+!assets/uploads/products/.gitkeep
+!assets/uploads/umkm/.gitkeep
+docs/screenshots
+UI Design Brief_JajanKu Bausasran.zip
+knowledge_base_jajanku_bausasran.md
+prd_web_umkm_kelurahan_bausasran.md
+*.log
+cookies.txt
+.DS_Store
+Thumbs.db

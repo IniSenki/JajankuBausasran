@@ -25,6 +25,9 @@ function redirect(string $path): never
 {
     if (!str_starts_with($path, 'http://') && !str_starts_with($path, 'https://')) {
         $path = base_url($path);
+        if ($path === '') {
+            $path = '/';
+        }
     }
     header('Location: ' . $path);
     exit;
